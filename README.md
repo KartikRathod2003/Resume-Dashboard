@@ -50,4 +50,4 @@ Helped recruiters quickly assess my strongest skills, tools, and relevant projec
 Showcases my Power BI, data modeling, and DAX skills using my own professional journey as a real dataset.
 
 Screenshots / Demos:-
-Show what the dashboard looks like:-
+Show what the dashboard looks like:- [https://github.com/KartikRathod2003/Resume-Dashboard/blob/main/ResumeDashboardSS.png]
